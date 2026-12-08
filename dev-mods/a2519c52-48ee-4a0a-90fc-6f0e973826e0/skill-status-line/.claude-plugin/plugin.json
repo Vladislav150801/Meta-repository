@@ -1,0 +1,5 @@
+{
+  "name": "skill-status-line",
+  "version": "0.1.0",
+  "description": "Shows the active skill name in the status line with slash notation"
+}
